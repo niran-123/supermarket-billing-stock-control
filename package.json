@@ -1,0 +1,25 @@
+{
+  "name": "smartmart-cloud-billing",
+  "version": "1.0.0",
+  "description": "Cloud-based Supermarket Billing and Stock Control System on Azure",
+  "main": "backend/server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["azure", "supermarket", "billing", "stock", "nodejs", "cloud"],
+  "author": "SmartMart Team",
+  "license": "MIT"
+}
